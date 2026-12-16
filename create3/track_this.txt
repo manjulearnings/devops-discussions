@@ -1,2 +1,2 @@
 test file
-this is edited locally
+this is edited locallythis is edited in remote
